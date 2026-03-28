@@ -1,0 +1,7 @@
+Open Source Manifesto
+Date: Sat Mar 28 18:56:13 UTC 2026
+
+I believe that open source represents innovation.
+Tools like git show how collaboration and transparency can create powerful technology.
+In the future, I would like to build open-source learning platform and share it freely with the world.
+Open knowledge allows communities to learn, innovate, and improve technology together.
